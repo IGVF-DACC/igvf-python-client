@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "IGVF Project API",
-    "version": "139.0.1"
+    "version": "139.1.0"
   },
   "servers": [
     {
@@ -1805,6 +1805,7 @@
                   "mitochondrial variants by cell heteroplasmy matrix",
                   "model parameters",
                   "modification state",
+                  "motif compendium",
                   "motif protein mapping",
                   "motif-overlapping differential guide quantifications",
                   "motifs",
@@ -2125,6 +2126,7 @@
                   "mitochondrial variants by cell heteroplasmy matrix",
                   "model parameters",
                   "modification state",
+                  "motif compendium",
                   "motif protein mapping",
                   "motif-overlapping differential guide quantifications",
                   "motifs",
@@ -2866,6 +2868,7 @@
                   "mitochondrial variants by cell heteroplasmy matrix",
                   "model parameters",
                   "modification state",
+                  "motif compendium",
                   "motif protein mapping",
                   "motif-overlapping differential guide quantifications",
                   "motifs",
@@ -3142,6 +3145,7 @@
                   "mitochondrial variants by cell heteroplasmy matrix",
                   "model parameters",
                   "modification state",
+                  "motif compendium",
                   "motif protein mapping",
                   "motif-overlapping differential guide quantifications",
                   "motifs",
@@ -49481,7 +49485,9 @@
                 "title": "File Set Type",
                 "enum": [
                   "decision tree",
+                  "linear regression",
                   "logistic regression",
+                  "Markov model",
                   "neural network",
                   "random forest",
                   "support vector machine",
@@ -86997,6 +87003,7 @@
                   "mitochondrial variants by cell heteroplasmy matrix",
                   "model parameters",
                   "modification state",
+                  "motif compendium",
                   "motif protein mapping",
                   "motif-overlapping differential guide quantifications",
                   "motifs",
@@ -87273,6 +87280,7 @@
                   "mitochondrial variants by cell heteroplasmy matrix",
                   "model parameters",
                   "modification state",
+                  "motif compendium",
                   "motif protein mapping",
                   "motif-overlapping differential guide quantifications",
                   "motifs",
@@ -88930,6 +88938,7 @@
                 "mitochondrial variants by cell heteroplasmy matrix",
                 "model parameters",
                 "modification state",
+                "motif compendium",
                 "motif protein mapping",
                 "motif-overlapping differential guide quantifications",
                 "motifs",
@@ -89200,6 +89209,7 @@
                 "mitochondrial variants by cell heteroplasmy matrix",
                 "model parameters",
                 "modification state",
+                "motif compendium",
                 "motif protein mapping",
                 "motif-overlapping differential guide quantifications",
                 "motifs",
@@ -99827,7 +99837,9 @@
             "type": "string",
             "enum": [
               "decision tree",
+              "linear regression",
               "logistic regression",
+              "Markov model",
               "neural network",
               "random forest",
               "support vector machine",
